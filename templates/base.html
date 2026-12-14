@@ -151,6 +151,12 @@
     {% block content_full %}{% endblock %}
     {% endif %}
 
+    {# 版权署名。放在 {% endif %} 之外，所以登录页和登录后都有。
+       **刻意不出现在打印件上**：export/print.html 与 batch_print.html 不继承
+       base.html，而那两张纸是带本人手写签名的凭证——凭证上印软件版权行没有
+       道理，归档的也不是软件。错误页同理不继承。 #}
+    <footer class="potms-footer">© 2026 cyx_98　保留所有权利。</footer>
+
     <script src="{{ url_for('static', filename='vendor/bootstrap/bootstrap.bundle.min.js') }}"></script>
     <script src="{{ url_for('static', filename='js/main.js') }}"></script>
     {% block scripts %}{% endblock %}

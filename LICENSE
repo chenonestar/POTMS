@@ -1,0 +1,29 @@
+版权所有 (c) 2026 cyx_98
+保留所有权利。
+
+本软件及其配套文档的著作权归 cyx_98 所有。未经著作权人书面许可，不得复制、
+修改、分发或用于其他用途。
+
+
+================================================================================
+第三方组件
+================================================================================
+
+本仓库各版本的 vendor 目录下包含第三方前端组件，**不在上述声明的范围内**，
+各自按其原许可授权：
+
+  Bootstrap         MIT License    Copyright (c) 2011-2024 The Bootstrap Authors
+  Bootstrap Icons   MIT License    Copyright (c) 2019-2024 The Bootstrap Authors
+
+对应路径：
+
+  static/vendor/                                  （Python 版）
+  potms-go/static/vendor/                         （Go 版）
+  potms-rust/static/vendor/                       （Rust 版）
+  potms-dotnet/src/POTMS/wwwroot/vendor/          （.NET 版）
+  potms-java/src/main/resources/static/vendor/    （Java 版）
+
+各组件的版权与许可声明保留在其文件头注释中，随文件一同分发。
+
+（这一节不是可选的客套：MIT 要求分发时随附版权与许可声明，而上面那句
+「保留所有权利」如果不作这个划分，就是对这些文件的错误声明。）

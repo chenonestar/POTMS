@@ -662,3 +662,18 @@ a.text-decoration-none { color: inherit; }
     body { font-size: 11pt; background: #fff; }
     @page { margin: 1.5cm; size: A4; }
 }
+
+/* -------------------------------------------------------------------
+   版权署名页脚
+   ------------------------------------------------------------------- */
+.potms-footer {
+    margin-top: 32px;
+    padding: 14px 0 18px;
+    border-top: 1px solid var(--line-light);
+    text-align: center;
+    font-size: 12px;
+    /* --muted 在纸色底上对比度 4.38:1，略低于 4.5；这一行是 12px 小字，
+       所以用 --ink 再压透明度，而不是直接用 --muted。 */
+    color: var(--ink);
+    opacity: .62;
+}
